@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42775263308",
+    "project_id": "homeserviceapp-b087f",
+    "storage_bucket": "homeserviceapp-b087f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42775263308:android:38f2fce3c29e53dbfe5ce9",
+        "android_client_info": {
+          "package_name": "com.example.homeserviceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF-ptijos6d0I-pAKmyAianbhza_aSIRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

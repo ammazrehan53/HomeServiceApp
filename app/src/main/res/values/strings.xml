@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Home Service</string>
+    <string name="service_name">Service Name</string>
+    <string name="service_description">Service Description</string>
+    <string name="service_price">Service Price</string>
+    <string name="add_service">Add Service</string>
+    <string name="services">Services</string>
+    <string name="add_post">Add Post</string>
+    <string name="post_title">Post Title</string>
+    <string name="post_content">Post Content</string>
+    <string name="posts">Posts</string>
+    <string name="signup_prompt">signup_prompt</string>
+    <string name="login">login</string>
+    <string name="password">password</string>
+    <string name="email">email</string>
+    <string name="forgot_password">forgot_password</string>
+    <string name="reset_password">reset_password</string>
+    <string name="back_to_login">back_to_login</string>
+    <string name="login_prompt">login_prompt</string>
+    <string name="signup">signup</string>
+    <string name="name">name</string>
+    <string name="delete">delete</string>
+    <string name="edit">edit</string>
+        <string name="title_home">Home</string>
+        <string name="title_booking">Bookings</string>
+        <string name="title_profile">Profile</string>
+    <string name="manage_posts">Manage Posts</string>
+
+
+</resources>
+
